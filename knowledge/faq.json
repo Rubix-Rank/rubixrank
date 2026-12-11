@@ -1,0 +1,100 @@
+{
+  "general": [
+    {
+      "q": "What is RubixRank?",
+      "a": "RubixRank is an IT and digital marketing company helping businesses strengthen their digital presence through SEO, digital marketing, website development, app development, advertising and white-label solutions."
+    },
+    {
+      "q": "What services does RubixRank provide?",
+      "a": "Our service areas include SEO, digital marketing, website development, app development, Google Ads, Meta Ads and white-label digital marketing partnerships."
+    },
+    {
+      "q": "Does RubixRank work with startups and small businesses?",
+      "a": "Yes. We work with businesses at different stages, from startups establishing their digital presence to established companies looking to improve their digital capabilities."
+    },
+    {
+      "q": "Do you provide services worldwide?",
+      "a": "Yes. RubixRank works with businesses worldwide across any country or region, tailoring strategies to each target market."
+    },
+    {
+      "q": "Can I hire RubixRank for a single service?",
+      "a": "Absolutely. You can approach us for an individual requirement or discuss a broader combination of digital marketing and technology solutions."
+    },
+    {
+      "q": "Does RubixRank offer white-label services?",
+      "a": "Yes. We offer white-label digital marketing partnership opportunities for agencies, freelancers and consultants who want to expand their service offerings."
+    },
+    {
+      "q": "How do I get started?",
+      "a": "Tell us about your business, your requirements and your objectives through our contact page. We’ll discuss your needs and the appropriate next steps."
+    }
+  ],
+  "seo": [
+    {
+      "q": "What does an SEO agency do?",
+      "a": "An SEO agency helps businesses improve their visibility in organic search results through technical SEO, keyword research, on-page optimization, content strategy, link building and performance monitoring."
+    },
+    {
+      "q": "How long does SEO take to show results?",
+      "a": "SEO is a long-term process. Some technical improvements may show earlier effects, while meaningful ranking and organic traffic growth often takes several months depending on your website, competition, industry and starting position."
+    },
+    {
+      "q": "Do you guarantee first-page Google rankings?",
+      "a": "No responsible SEO agency can guarantee specific Google rankings. Search algorithms and competition are outside any agency’s direct control. We focus on implementing a strategy designed to improve organic visibility and business performance."
+    },
+    {
+      "q": "Is local SEO different from regular SEO?",
+      "a": "Local SEO focuses on improving visibility for searches with geographic intent, including Google Maps and location-based results. Traditional SEO targets broader national or international searches."
+    },
+    {
+      "q": "How much do SEO services cost?",
+      "a": "SEO pricing depends on your website size, industry competition, target locations, required services and monthly workload."
+    }
+  ],
+  "digitalMarketing": [
+    {
+      "q": "Should I invest in SEO or paid advertising?",
+      "a": "SEO focuses on building organic search visibility over time, while paid advertising can provide immediate campaign exposure when properly configured. Both can complement each other depending on your goals, timeline and budget."
+    },
+    {
+      "q": "How do you measure digital marketing performance?",
+      "a": "Performance is measured through metrics such as organic traffic, search visibility, advertising conversions, cost per lead, website enquiries and social media engagement, depending on campaign objectives."
+    },
+    {
+      "q": "How much does digital marketing cost?",
+      "a": "Costs depend on the selected services, campaign complexity, target market and monthly workload. Advertising budgets and agency service fees should be considered separately."
+    }
+  ],
+  "websiteDevelopment": [
+    {
+      "q": "Do you develop WordPress and eCommerce websites?",
+      "a": "Yes. WordPress development and eCommerce development (including product pages, shopping cart, checkout and payment integrations) can be scoped around your requirements."
+    },
+    {
+      "q": "Will my website work on mobile devices and be SEO-friendly?",
+      "a": "Yes. Responsive development and foundational SEO considerations (page structure, metadata, mobile responsiveness, image optimization and technical configuration) are built into our development approach."
+    },
+    {
+      "q": "Can you redesign my existing website?",
+      "a": "Yes. Website redesign projects focus on improving visual design, navigation, performance, content structure and functionality while considering existing SEO URLs and rankings."
+    },
+    {
+      "q": "Do you provide website maintenance after launch?",
+      "a": "Maintenance can be discussed as a separate arrangement depending on your website technology, update requirements, security needs and support expectations."
+    }
+  ],
+  "whiteLabel": [
+    {
+      "q": "What is a white label digital marketing agency?",
+      "a": "A white label digital marketing agency provides services that another agency can offer under its own brand. The fulfillment partner handles agreed execution while the agency maintains its client relationship."
+    },
+    {
+      "q": "Can I outsource only SEO services or work as a freelancer?",
+      "a": "Yes. Freelancers, consultants, independent marketers and agencies can discuss partnership requirements or individual white-label services like SEO."
+    },
+    {
+      "q": "Will you contact my clients directly?",
+      "a": "Client communication arrangements are agreed before work begins. If you want to manage all client communication yourself, establish that requirement during onboarding."
+    }
+  ]
+}

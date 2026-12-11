@@ -1,0 +1,19 @@
+{
+  "contactPage": "https://www.rubixrank.com/contact.html",
+  "consultationOffer": "Free SEO and digital growth conversations for businesses worldwide.",
+  "enquiryProcess": [
+    "Tell Us Your Vision: Share your business, challenges, website URL, target market, and goals.",
+    "Understand the Opportunity: We review your requirements and identify suitable solutions.",
+    "Discuss Next Steps: Receive a clear scope, personalized quotation, and action plan."
+  ],
+  "officialLinks": {
+    "website": "https://www.rubixrank.com/",
+    "vercel": "https://rubixrank.vercel.app/",
+    "founderLinkedIn": "https://www.linkedin.com/in/parth-saraiya-seo-expert"
+  },
+  "channels": [
+    "Website Contact Form (/contact.html)",
+    "RubixRank AI Assistant (24/7 Website Chat Widget)",
+    "RubixRank Telegram Bot (when configured)"
+  ]
+}

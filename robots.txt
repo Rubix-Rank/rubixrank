@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+Sitemap: https://www.rubixrank.com/sitemap.xml

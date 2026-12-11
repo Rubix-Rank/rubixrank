@@ -1,0 +1,177 @@
+{
+  "overview": "RubixRank brings together digital marketing, technology and creative thinking to help businesses establish their presence, reach customers and build for the future.",
+  "services": [
+    {
+      "id": "seo",
+      "name": "Search Engine Optimization (SEO)",
+      "url": "/seo.html",
+      "headline": "Be the Answer When Your Customers Search.",
+      "summary": "Strategic SEO services built around your website, target market, and business goals.",
+      "capabilities": [
+        "Technical SEO & Site Audits",
+        "Keyword Research & Search Intent Mapping",
+        "On-Page Optimization",
+        "Off-Page SEO & Link Building",
+        "Local SEO (Google Maps & location-based searches)",
+        "eCommerce SEO",
+        "Content Strategy & Optimization",
+        "Competitor Analysis & Monthly Reporting"
+      ],
+      "process": ["Discover", "Analyze", "Strategize", "Optimize", "Monitor & Improve"],
+      "guaranteesPolicy": "No responsible SEO agency can guarantee specific Google rankings. RubixRank focuses on implementing a strategy designed to improve organic visibility and business performance."
+    },
+    {
+      "id": "digital-marketing",
+      "name": "Digital Marketing",
+      "url": "/digital-marketing.html",
+      "headline": "Stop Marketing Everywhere. Start Connecting With the Right People.",
+      "summary": "Connected digital marketing built around your business goals and measured clearly.",
+      "capabilities": [
+        "Search Engine Optimization (SEO)",
+        "Google Ads Management",
+        "Meta Ads Management (Facebook & Instagram)",
+        "Social Media Marketing",
+        "Content Marketing",
+        "Performance Marketing & Conversion Tracking"
+      ]
+    },
+    {
+      "id": "website-development",
+      "name": "Website Development",
+      "url": "/website-development.html",
+      "headline": "Don’t Just Have a Website. Create a Reason to Choose You.",
+      "summary": "Modern, responsive, SEO-ready websites designed for credibility, speed, and conversions.",
+      "capabilities": [
+        "Business Websites",
+        "WordPress Website Development",
+        "eCommerce Development (product pages, cart, checkout, payment integrations)",
+        "Landing Pages",
+        "Website Redesigns (preserving existing SEO URLs and structure)",
+        "Custom Web Development",
+        "Foundational SEO & Mobile Responsiveness",
+        "Post-Launch Maintenance (separate arrangement)"
+      ],
+      "process": [
+        "Understand Your Business",
+        "Plan the Structure",
+        "Design the Experience",
+        "Develop the Website",
+        "Test and Review",
+        "Launch Your Website"
+      ]
+    },
+    {
+      "id": "app-development",
+      "name": "App Development",
+      "url": "/services.html",
+      "headline": "Turn Your Ideas Into Digital Experiences.",
+      "summary": "Application development for businesses looking to serve customers better or streamline internal operations."
+    },
+    {
+      "id": "paid-ads",
+      "name": "Google & Meta Advertising",
+      "url": "/digital-marketing.html",
+      "headline": "Reach the Right Audience. Make Every Campaign Count.",
+      "summary": "Targeted paid advertising on Google and Meta platforms, planned around audience, location, competition, and budget."
+    },
+    {
+      "id": "white-label",
+      "name": "White Label Digital Marketing",
+      "url": "/white-label.html",
+      "headline": "You Build the Brand. We’ll Help You Expand the Delivery.",
+      "summary": "White-label fulfillment for agencies, freelancers, and consultants. You own the client relationship; RubixRank supports the delivery.",
+      "capabilities": [
+        "White-Label SEO",
+        "White-Label Paid Advertising",
+        "White-Label Website Development",
+        "White-Label App Development"
+      ],
+      "clientCommunication": "Client communication arrangements are agreed before work begins. Agencies can manage all client communication themselves."
+    },
+    {
+      "id": "custom-crm",
+      "name": "Custom CRM Development",
+      "url": "/custom-crm.html",
+      "headline": "Stop Bending Your Business to Fit a Generic CRM.",
+      "summary": "Tailored CRM software built around your exact sales pipeline, team workflows, automations, and integrations with zero per-seat SaaS tax.",
+      "capabilities": [
+        "Visual Sales Pipeline & Custom Deal Stages",
+        "Automated Lead Capture & Smart Routing",
+        "Role-Based Access & Audit Trails",
+        "Quotes, Invoices & Post-Sale Handoff",
+        "WhatsApp, Telegram, Email & API Integrations",
+        "Real-Time Executive Dashboards & Data Migration"
+      ]
+    },
+    {
+      "id": "ai-chatbot-automation",
+      "name": "AI Chatbot & Lead Automation",
+      "url": "/ai-chatbot-automation.html",
+      "headline": "Turn Midnight Visitors Into Qualified Leads Automatically.",
+      "summary": "24/7 trained AI assistants, instant lead qualification, Telegram/WhatsApp alerts, and CRM workflow sync."
+    },
+    {
+      "id": "custom-erp-portals",
+      "name": "Custom ERP & Business Portals",
+      "url": "/custom-erp-portals.html",
+      "headline": "Run Your Entire Operation From One Unified Command Portal.",
+      "summary": "Custom internal ERPs, branded client portals, vendor dashboards, inventory, and billing automation."
+    },
+    {
+      "id": "ecommerce-growth",
+      "name": "E-Commerce Growth Solution",
+      "url": "/ecommerce-growth.html",
+      "headline": "Turn Product Browsers Into Repeat, High-Margin Buyers.",
+      "summary": "Storefront engineering, product & category SEO, Google & Meta retargeting ads, and checkout optimization."
+    },
+    {
+      "id": "startup-growth",
+      "name": "Startup Growth & MVP Launch",
+      "url": "/startup-growth.html",
+      "headline": "Turn Your Startup From Just an Idea Into a Traction Machine.",
+      "summary": "End-to-end startup growth from MVP web/app engineering and launch site to first 100 customers, SEO moat, and custom CRM."
+    },
+    {
+      "id": "lead-generation",
+      "name": "Lead Generation",
+      "url": "/lead-generation.html",
+      "headline": "Stop Chasing Cold Prospects. Build a Predictable Lead Engine.",
+      "summary": "Exclusive B2B & B2C inbound lead funnels combining Google & Meta Ads, conversion landing pages, AI qualification, and instant CRM routing."
+    },
+    {
+      "id": "local-seo",
+      "name": "Local SEO & Google Maps",
+      "url": "/local-seo.html",
+      "headline": "When Nearby Customers Search, Show Up First—Not Page Three.",
+      "summary": "Google Business Profile optimization, Map Pack rankings, city & service-area landing pages, NAP citations, and review velocity."
+    },
+    {
+      "id": "paid-ads",
+      "name": "Google & Meta Ads (PPC)",
+      "url": "/paid-ads.html",
+      "headline": "Stop Buying Random Clicks. Scale Ads That Pay for Themselves.",
+      "summary": "ROI-focused Google Ads and Meta Ads management with conversion tracking, negative-keyword sculpting, and landing page alignment."
+    },
+    {
+      "id": "ui-ux-design",
+      "name": "UI/UX Design & Prototyping",
+      "url": "/ui-ux-design.html",
+      "headline": "Design That Makes Complex Products Feel Effortless.",
+      "summary": "Website interfaces, SaaS & CRM dashboards, mobile app UI/UX, wireframes, and clickable prototypes."
+    },
+    {
+      "id": "website-care",
+      "name": "Website Care & Speed Optimization",
+      "url": "/website-care.html",
+      "headline": "Keep Your Website Fast, Secure, and Never Offline.",
+      "summary": "Core Web Vitals speed tuning, tested CMS/plugin updates, daily off-site backups, and ongoing website care."
+    },
+    {
+      "id": "cro",
+      "name": "Conversion Rate Optimization (CRO)",
+      "url": "/cro.html",
+      "headline": "Double Your Leads Without Spending Another Dollar on Ad Traffic.",
+      "summary": "Behavioral funnel audits, above-the-fold clarity rewrites, form & checkout friction removal, and hypothesis-driven A/B testing."
+    }
+  ]
+}

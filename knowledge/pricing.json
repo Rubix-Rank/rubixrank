@@ -1,0 +1,13 @@
+{
+  "pricingModel": "Custom / Scope-Based",
+  "currencySupport": ["USD", "INR"],
+  "publishedPackages": false,
+  "note": "RubixRank does not publish fixed one-size-fits-all pricing packages. All pricing and project timelines are tailored after understanding your website, business goals, and scope.",
+  "factors": {
+    "seo": "Depends on website size, industry competition, target locations, required services, and monthly workload.",
+    "digitalMarketing": "Depends on selected services, campaign complexity, target market, and monthly workload. Advertising budgets and agency service fees are considered separately.",
+    "websiteDevelopment": "Depends on number of pages, design requirements, functionality, integrations, technology, and project complexity.",
+    "whiteLabel": "Depends on services, project complexity, workload, and deliverables."
+  },
+  "quotationProcess": "Share your website URL, target market, and requirements via the Contact page, AI Assistant, or Telegram to receive a personalized quotation and free initial growth/SEO audit conversation."
+}

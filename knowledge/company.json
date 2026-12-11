@@ -1,0 +1,49 @@
+{
+  "name": "RubixRank",
+  "tagline": "Think Beyond Digital. Build Beyond Limits.",
+  "slogan": "Think Bigger. Build Smarter. Move Forward.",
+  "description": "RubixRank is an IT and digital marketing company helping businesses strengthen their digital presence through SEO, digital marketing, website development, app development, Google & Meta Ads, and white-label solutions.",
+  "founder": {
+    "name": "Saraiya Parth",
+    "role": "Founder & CEO",
+    "bio": "An SEO specialist who leads strategy across search, digital marketing, website and app projects at RubixRank.",
+    "focusAreas": [
+      "SEO strategy",
+      "Technical SEO",
+      "Digital marketing",
+      "Web and app delivery"
+    ],
+    "linkedin": "https://www.linkedin.com/in/parth-saraiya-seo-expert"
+  },
+  "philosophy": [
+    {
+      "title": "We Start With Your Business",
+      "summary": "Before discussing tools, channels or services, we understand what you are trying to achieve."
+    },
+    {
+      "title": "We Think Beyond Individual Services",
+      "summary": "Your website, search visibility, marketing and technology should support a connected business strategy."
+    },
+    {
+      "title": "We Focus on What Matters",
+      "summary": "Every business has different priorities. We focus on the requirements, opportunities and scope that make sense for your goals."
+    },
+    {
+      "title": "We Value Clarity",
+      "summary": "You should understand what you are investing in, what the work involves and what happens next."
+    },
+    {
+      "title": "We Believe Growth Is an Ongoing Process",
+      "summary": "Digital strategies need attention, evaluation and improvement as customer expectations and markets evolve."
+    }
+  ],
+  "marketsServed": {
+    "primary": ["Worldwide"],
+    "note": "RubixRank serves businesses worldwide across every region and time zone."
+  },
+  "websites": [
+    "https://www.rubixrank.com/",
+    "https://rubixrank.vercel.app/"
+  ],
+  "businessHours": "Not published on website; enquiries are accepted 24/7 via the website contact form, AI Assistant, and Telegram."
+}
