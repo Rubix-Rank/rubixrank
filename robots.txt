@@ -1,7 +1,108 @@
+# RubixRank robots.txt — Search Engine, AEO & GEO (AI Search) Directives
+
 User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /knowledge/
 Disallow: /lib/
 
+# === Search & Answer Engines (SEO / AEO) ===
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+# === Generative AI & LLM Crawlers (GEO) ===
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+User-agent: Claude-Web
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+User-agent: Applebot
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+User-agent: YouBot
+Allow: /
+Disallow: /api/
+Disallow: /knowledge/
+Disallow: /lib/
+
+# Sitemap & AI Summary (llms.txt)
 Sitemap: https://www.rubixrank.com/sitemap.xml

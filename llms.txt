@@ -1,0 +1,35 @@
+# RubixRank
+
+> RubixRank is an IT, digital marketing, and custom software agency founded by Saraiya Parth, serving businesses worldwide with SEO, Local SEO, Digital Marketing, Lead Generation, Google & Meta Ads, CRO, Website & App Development, UI/UX Design, Website Care, White-Label Fulfillment, Custom CRM, AI Chatbot Automation, Custom ERP & Portals, E-Commerce Growth, and Startup Growth.
+
+- Official Website: https://www.rubixrank.com/
+- Direct Email: Parth@rubixrank.com
+- Founder & CEO: Saraiya Parth (https://www.linkedin.com/in/parth-saraiya-seo-expert)
+- Markets Served: Worldwide (Global & Local Markets)
+- Sitemap: https://www.rubixrank.com/sitemap.xml
+
+## Core Services
+- [All Services Overview](https://www.rubixrank.com/services.html): Full-stack digital marketing, SEO, web/app engineering, and white-label capabilities.
+- [Search Engine Optimization (SEO)](https://www.rubixrank.com/seo.html): Technical SEO, on-page optimization, off-page authority, eCommerce SEO, and search content strategy.
+- [Local SEO](https://www.rubixrank.com/local-seo.html): Google Business Profile optimization, Google Maps 3-Pack rankings, NAP citations, and city landing pages.
+- [Digital Marketing](https://www.rubixrank.com/digital-marketing.html): Connected organic search, paid media, social media, content, and conversion analytics.
+- [Lead Generation](https://www.rubixrank.com/lead-generation.html): High-intent B2B and B2C inbound lead funnels with AI qualification and CRM routing.
+- [Google & Meta Ads (PPC)](https://www.rubixrank.com/paid-ads.html): ROI-focused Google Search, Shopping, and Meta retargeting campaigns.
+- [Conversion Rate Optimization (CRO)](https://www.rubixrank.com/cro.html): Behavioral funnel audits, copy clarity, checkout/form UX fixes, and A/B testing.
+- [Website Development](https://www.rubixrank.com/website-development.html): Fast, responsive, SEO-ready business websites, WordPress, eCommerce, and landing pages.
+- [App Development](https://www.rubixrank.com/app-development.html): Custom iOS, Android, SaaS web applications, and startup MVPs.
+- [UI/UX Design](https://www.rubixrank.com/ui-ux-design.html): Conversion-focused website interfaces, SaaS dashboards, and interactive prototypes.
+- [Website Care & Speed](https://www.rubixrank.com/website-care.html): Core Web Vitals optimization, tested updates, backups, and security hardening.
+- [White Label Digital Marketing](https://www.rubixrank.com/white-label.html): Behind-the-scenes SEO, paid ads, web, and app fulfillment for partner agencies.
+
+## Custom Solutions
+- [Custom CRM Development](https://www.rubixrank.com/custom-crm.html): Tailored CRM software with zero per-seat SaaS tax, custom pipelines, and omnichannel sync.
+- [AI Chatbot & Lead Automation](https://www.rubixrank.com/ai-chatbot-automation.html): 24/7 verified knowledge-base AI assistants with Telegram, WhatsApp, and CRM integration.
+- [Custom ERP & Business Portals](https://www.rubixrank.com/custom-erp-portals.html): Internal operations hubs, client portals, vendor dashboards, and inventory/billing systems.
+- [E-Commerce Growth Solution](https://www.rubixrank.com/ecommerce-growth.html): Storefront speed, product & category SEO, checkout UX, and dynamic retargeting.
+- [Startup Growth & MVP Launch](https://www.rubixrank.com/startup-growth.html): End-to-end startup roadmap from MVP build and first 100 customers to SEO moat and CRM scale.
+
+## Company & Proof
+- [About RubixRank & Saraiya Parth](https://www.rubixrank.com/about.html): Agency philosophy, founder background, and global delivery approach.
+- [Case Studies](https://www.rubixrank.com/case-studies.html): Real-world Challenge -> Execution -> Outcome breakdowns across SEO, Ads, Web, and CRM.
+- [Contact RubixRank](https://www.rubixrank.com/contact.html): Request a free audit, custom quote, or connect via Telegram and AI Assistant.
